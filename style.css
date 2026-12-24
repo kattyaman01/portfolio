@@ -1170,3 +1170,35 @@ body.dark-mode #theme-toggle {
         padding: 25px;
     }
 }
+/* DARK MODE BUTTONS */
+
+body.dark-mode .secondary-btn {
+    background: #172033;
+    color: #a5b4fc;
+    border-color: #818cf8;
+}
+
+body.dark-mode .secondary-btn:hover {
+    background: #253047;
+}
+
+body.dark-mode .social-links a {
+    color: #cbd5e1;
+}
+
+body.dark-mode .social-links a:hover {
+    color: #818cf8;
+}
+/* RESPONSIVE PROFILE IMAGE */
+
+.profile img {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+/* SMOOTH SCROLL FIX */
+
+section {
+    scroll-margin-top: 110px;
+}
