@@ -381,22 +381,31 @@
     </footer>
 
 
-    <script>
-        const themeBtn = document.getElementById("theme-toggle");
+<script>
+    const themeBtn = document.getElementById("theme-toggle");
 
-        themeBtn.addEventListener("click", function () {
-            document.body.classList.toggle("dark-mode");
+    // Check saved theme
+    if (localStorage.getItem("theme") === "dark") {
+        document.body.classList.add("dark-mode");
+        themeBtn.textContent = "☀️";
+    }
 
-            if (document.body.classList.contains("dark-mode")) {
-                themeBtn.innerHTML = "☀️";
-            }
-            else {
-                themeBtn.innerHTML = "🌙";
+    // Change theme
+    themeBtn.addEventListener("click", function () {
 
-            }
+        document.body.classList.toggle("dark-mode");
 
-        });
-    </script>
+        const isDark =
+            document.body.classList.contains("dark-mode");
+
+        themeBtn.textContent = isDark ? "☀️" : "🌙";
+
+        localStorage.setItem(
+            "theme",
+            isDark ? "dark" : "light"
+        );
+    });
+</script>
 
 </body>
 
