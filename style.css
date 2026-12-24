@@ -1151,3 +1151,22 @@ body.dark-mode textarea {
 body.dark-mode #theme-toggle {
     background: #1f2937;
 }
+
+@media (max-width: 768px) {
+    .home {
+        padding: 50px 20px;
+        gap: 30px;
+    }
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .contact-container {
+        padding: 25px;
+    }
+}
